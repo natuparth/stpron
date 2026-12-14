@@ -32,7 +32,7 @@ export function UserList(props){
               <div>{user.married === "Yes" ? married.true: married.false}
               
               </div>
-              <div><img src={process.env.PUBLIC_URL + user.picUrl} width="100px" height="100px" /></div>
+              <div><img src={user.picUrl} width="100px" height="100px" /></div>
               <div onClick={()=>props.editUser(user)}> Edit <i className="fa fa-edit fa-2x"></i></div>
           </div>
         })
